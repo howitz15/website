@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<!-- Every HTML page starts with this line. It tells the browser to use modern HTML5. -->
+<html lang="en">
+
+<head>
+  <!-- The <head> holds information ABOUT the page. Nothing here is shown on screen. -->
+  <meta charset="UTF-8">
+  <!-- Makes the page scale properly on phones -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- SECURITY: Content Security Policy (CSP).
+       Only lets the browser load scripts, styles and images from this site itself.
+       It's a strong defence against cross-site scripting (XSS).
+       GitHub Pages can't send custom HTTP headers, so for now we set it with a meta tag.
+       In Phase 3 we move it into a real HTTP header (Cloudflare). -->
+  <meta http-equiv="Content-Security-Policy"
+        content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; base-uri 'self'; form-action 'self'">
+
+  <!-- SECURITY: don't leak the full URL to other sites when someone clicks a link -->
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+
+  <title>Oluwole Banjoko | Security & DevSecOps</title>
+  <meta name="description" content="Information security analyst learning DevSecOps in public.">
+
+  <!-- Link to our stylesheet (all the visual design lives in style.css) -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <!-- The <body> holds everything that appears on screen. -->
+
+  <header class="site-header">
+    <a class="logo" href="/">OB</a>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#journey">Journey</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- "Hero" section: the big intro at the top of the page -->
+    <section class="hero">
+      <p class="eyebrow">Information Security · GRC · Cloud</p>
+      <h1>Oluwole Banjoko</h1>
+      <p class="tagline">
+        Security analyst building this website in public, and securing it
+        one DevSecOps practice at a time.
+      </p>
+    </section>
+
+    <section id="about">
+      <h2>About</h2>
+      <p>
+        I work in IT access governance and audit compliance. I hold ISC2 CC,
+        CompTIA Security+ and CRISC, and I'm a Google Cloud Professional Cloud Architect.
+      </p>
+      <p>
+        This site is my lab. Every upgrade adds a new web skill and a new security control.
+      </p>
+    </section>
+
+    <section id="journey">
+      <h2>The journey</h2>
+      <!-- An ordered list (<ol>) because the phases happen in sequence -->
+      <ol class="phases">
+        <li class="done"><strong>Phase 1:</strong> Static site on GitHub Pages, custom domain, HTTPS, DNS hardening</li>
+        <li><strong>Phase 2:</strong> CI pipeline with secret scanning, Dependabot and CodeQL</li>
+        <li><strong>Phase 3:</strong> Static site generator, SBOM and security headers</li>
+        <li><strong>Phase 4:</strong> Containers on Cloud Run, image scanning, keyless deploys</li>
+        <li><strong>Phase 5:</strong> Terraform and IaC scanning</li>
+        <li><strong>Phase 6:</strong> Backend API with SAST, DAST and a WAF</li>
+        <li><strong>Phase 7:</strong> Supply chain security and ISO 27001 control mapping</li>
+      </ol>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>
+        <!-- rel="noopener noreferrer" stops the opened page from controlling this one -->
+        Find me on
+        <a href="https://github.com/howitz15" target="_blank" rel="noopener noreferrer">GitHub</a>.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Built and secured by hand. Source on GitHub.</p>
+  </footer>
+</body>
+
+</html>

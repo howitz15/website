@@ -1,0 +1,124 @@
+/* style.css: controls how the page LOOKS.
+   Each block is a "rule": a selector (which elements) + properties (how they look). */
+
+/* Variables: define colours once, reuse everywhere */
+:root {
+  --bg: #0f172a;        /* dark navy background */
+  --surface: #1e293b;   /* slightly lighter panels */
+  --text: #e2e8f0;      /* main text */
+  --muted: #94a3b8;     /* secondary text */
+  --accent: #22c55e;    /* green highlight */
+  --max-width: 760px;
+}
+
+/* Reset: make sizing predictable across browsers */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+}
+
+a {
+  color: var(--accent);
+}
+
+/* Header: logo on the left, nav links on the right */
+.site-header {
+  display: flex;                      /* flexbox lays children out in a row */
+  justify-content: space-between;
+  align-items: center;
+  max-width: var(--max-width);
+  margin: 0 auto;                     /* centres the block horizontally */
+  padding: 1.25rem 1.5rem;
+}
+
+.logo {
+  font-weight: 800;
+  font-size: 1.25rem;
+  text-decoration: none;
+}
+
+nav a {
+  color: var(--muted);
+  text-decoration: none;
+  margin-left: 1.25rem;
+}
+
+nav a:hover {
+  color: var(--text);
+}
+
+/* Main content column */
+main {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+section {
+  padding: 2.5rem 0;
+  border-bottom: 1px solid var(--surface);
+}
+
+.hero {
+  padding: 4rem 0 3rem;
+}
+
+.eyebrow {
+  color: var(--accent);
+  font-size: 0.85rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+h1 {
+  font-size: clamp(2.2rem, 6vw, 3.5rem); /* grows with screen size, within limits */
+  line-height: 1.1;
+  margin: 0.5rem 0 1rem;
+}
+
+h2 {
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+p + p {
+  margin-top: 0.75rem;   /* space between consecutive paragraphs */
+}
+
+.tagline {
+  color: var(--muted);
+  font-size: 1.15rem;
+  max-width: 34rem;
+}
+
+/* Journey list */
+.phases {
+  list-style: none;
+}
+
+.phases li {
+  background: var(--surface);
+  padding: 0.75rem 1rem;
+  border-radius: 8px;
+  margin-bottom: 0.6rem;
+  border-left: 4px solid var(--muted);
+}
+
+.phases li.done {
+  border-left-color: var(--accent);
+}
+
+footer {
+  text-align: center;
+  color: var(--muted);
+  font-size: 0.85rem;
+  padding: 2rem 1.5rem;
+}
