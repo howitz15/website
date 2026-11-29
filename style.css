@@ -7,7 +7,7 @@
   --surface: #1e293b;   /* slightly lighter panels */
   --text: #e2e8f0;      /* main text */
   --muted: #94a3b8;     /* secondary text */
-  --accent: #22c55e;    /* green highlight */
+  --accent: #42a5f5;    /* brand blue highlight */
   --max-width: 760px;
 }
 
@@ -39,10 +39,37 @@ a {
   padding: 1.25rem 1.5rem;
 }
 
-.logo {
+/* Logo + company name, side by side */
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;              /* space between logo and name */
+  color: var(--text);
   font-weight: 800;
-  font-size: 1.25rem;
+  font-size: 1.15rem;
   text-decoration: none;
+}
+
+.brand img {
+  display: block;
+}
+
+/* Contact details: label in a narrow column, value beside it */
+.contact-list {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: 0.5rem 1.5rem;
+}
+
+.contact-list dt {
+  color: var(--muted);
+}
+
+/* On small phones, hide the nav so the header doesn't get crowded */
+@media (max-width: 480px) {
+  nav {
+    display: none;
+  }
 }
 
 nav a {
@@ -67,8 +94,39 @@ section {
   border-bottom: 1px solid var(--surface);
 }
 
+/* Hero: badge on the left, text on the right */
 .hero {
-  padding: 4rem 0 3rem;
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  padding: 3.5rem 0 3rem;
+}
+
+.hero-logo {
+  flex-shrink: 0;           /* don't let the badge get squashed */
+  width: 200px;
+  height: auto;
+}
+
+.slogan {
+  color: var(--accent);
+  font-weight: 700;
+  font-size: 1.2rem;
+  margin-bottom: 0.75rem;
+}
+
+/* On narrow screens, stack the badge above the text */
+@media (max-width: 640px) {
+  .hero {
+    flex-direction: column;
+    text-align: center;
+  }
+  .hero-logo {
+    width: 170px;
+  }
+  .tagline {
+    margin: 0 auto;
+  }
 }
 
 .eyebrow {

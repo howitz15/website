@@ -19,8 +19,11 @@
   <!-- SECURITY: don't leak the full URL to other sites when someone clicks a link -->
   <meta name="referrer" content="strict-origin-when-cross-origin">
 
-  <title>Oluwole Banjoko | Security & DevSecOps</title>
-  <meta name="description" content="Information security analyst learning DevSecOps in public.">
+  <title>Data Varisentry | Intelligent Defense. Compliant by Design.</title>
+  <meta name="description" content="Data Varisentry: information security, GRC and cloud, built and secured in public.">
+
+  <!-- Favicon: the small icon in the browser tab. The shield-only mark reads best at tiny sizes. -->
+  <link rel="icon" href="logo-mark.svg" type="image/svg+xml">
 
   <!-- Link to our stylesheet (all the visual design lives in style.css) -->
   <link rel="stylesheet" href="style.css">
@@ -30,7 +33,12 @@
   <!-- The <body> holds everything that appears on screen. -->
 
   <header class="site-header">
-    <a class="logo" href="/">OB</a>
+    <!-- Logo + company name. alt="" because the name is already written next to it,
+         so screen readers don't read "Data Varisentry" twice. -->
+    <a class="brand" href="/">
+      <img src="logo-mark.svg" alt="" width="34" height="38">
+      <span>Data Varisentry</span>
+    </a>
     <nav>
       <a href="#about">About</a>
       <a href="#journey">Journey</a>
@@ -41,22 +49,28 @@
   <main>
     <!-- "Hero" section: the big intro at the top of the page -->
     <section class="hero">
-      <p class="eyebrow">Information Security · GRC · Cloud</p>
-      <h1>Oluwole Banjoko</h1>
-      <p class="tagline">
-        Security analyst building this website in public, and securing it
-        one DevSecOps practice at a time.
-      </p>
+      <!-- Full badge logo. alt text describes it for screen readers. -->
+      <img class="hero-logo" src="logo.svg" width="220" height="220"
+           alt="Data Varisentry badge: Intelligent Defense, Compliant by Design">
+      <div>
+        <p class="eyebrow">Information Security · GRC · Cloud</p>
+        <h1>Data Varisentry</h1>
+        <p class="slogan">Intelligent Defense. Compliant by Design.</p>
+        <p class="tagline">
+          Building this website in public, and securing it
+          one DevSecOps practice at a time.
+        </p>
+      </div>
     </section>
 
     <section id="about">
       <h2>About</h2>
       <p>
-        I work in IT access governance and audit compliance. I hold ISC2 CC,
-        CompTIA Security+ and CRISC, and I'm a Google Cloud Professional Cloud Architect.
+        Data Varisentry works across IT access governance, audit compliance,
+        risk management and cloud architecture.
       </p>
       <p>
-        This site is my lab. Every upgrade adds a new web skill and a new security control.
+        This site is our lab. Every upgrade adds a new web skill and a new security control.
       </p>
     </section>
 
@@ -76,16 +90,21 @@
 
     <section id="contact">
       <h2>Contact</h2>
-      <p>
+      <!-- A description list (<dl>): pairs of labels (<dt>) and values (<dd>) -->
+      <dl class="contact-list">
+        <dt>Email</dt>
+        <!-- mailto: opens the visitor's email app with the address filled in -->
+        <dd><a href="mailto:contact@datavarisentry.online">contact@datavarisentry.online</a></dd>
+
+        <dt>GitHub</dt>
         <!-- rel="noopener noreferrer" stops the opened page from controlling this one -->
-        Find me on
-        <a href="https://github.com/howitz15" target="_blank" rel="noopener noreferrer">GitHub</a>.
-      </p>
+        <dd><a href="https://github.com/howitz15" target="_blank" rel="noopener noreferrer">github.com/howitz15</a></dd>
+      </dl>
     </section>
   </main>
 
   <footer>
-    <p>Built and secured by hand. Source on GitHub.</p>
+    <p>&copy; 2026 Data Varisentry. Built and secured by hand.</p>
   </footer>
 </body>
 
