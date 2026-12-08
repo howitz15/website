@@ -1,0 +1,12 @@
+# dependabot.yml: keeps the actions used in our workflows up to date.
+# Each week Dependabot checks for newer versions and opens a pull request,
+# which then has to pass the same security checks as any other change.
+
+version: 2
+updates:
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    commit-message:
+      prefix: "deps"
